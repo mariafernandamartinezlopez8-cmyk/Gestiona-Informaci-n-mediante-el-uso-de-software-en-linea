@@ -1,5 +1,5 @@
 # Gestiona-Informaci-n-mediante-el-uso-de-software-en-linea
-REPOSITORIO PARA PARACTICAR JERCICIOS DE LA MATERIO, GESTIONA INFORMACIÓN EN LINEA
+REPOSITORIO PARA PRACTICAR EJERCICIOS DE LA MATERIA, GESTIONA INFORMACIÓN EN LINEA
 
 ¿Qué es?
 Es una plataforma en la nube que permite almacenar, gestionar y compartir proyectos de software utilizando el sistema de control de versiones Git.
